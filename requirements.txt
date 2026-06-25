@@ -1,0 +1,12 @@
+streamlit
+pandas
+fastapi
+uvicorn
+httpx
+beautifulsoup4
+lxml
+python-dotenv
+pydantic
+openpyxl
+playwright
+
