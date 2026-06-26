@@ -97,7 +97,7 @@ def render_existing_result() -> None:
 def main() -> None:
     init_session_state()
 
-    st.title("블로그 상위글 분석기")
+    st.title("🔎 블로그 상위글 분석기")
     st.write(
         "네이버 블로그 검색어 기준 상위 20개 게시글의 카테고리, 블로그 주제, "
         "게시글 태그, 사진 수, 글자 수를 분석합니다."
